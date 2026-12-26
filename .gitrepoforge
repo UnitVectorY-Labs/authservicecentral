@@ -6,6 +6,8 @@ config:
   language: go
   release: docker-go
   docker_port: 8080
+  docker_args:
+    - run
   release_github: false
   status: active
   justfile: true
